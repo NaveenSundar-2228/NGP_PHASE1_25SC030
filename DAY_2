@@ -1,95 +1,101 @@
 1.BY USING ESCAPE SEQUENCE
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	   
-		System.out.println("NGP \"CS\" batch");
-	}
+class Main{
+    public static void main(String[] args){
+        System.out.println("NGP \"CS\" batch ");
+    }
 }
-
+ 
 2.UNIT DIGIT
 import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	    Scanner sc = new Scanner(System.in);
-	      int a = sc.nextInt();
-	   	System.out.println(a%10);
-	}
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        System.out.println(a%10);
+    }
 }
 
-3.FLOAT VALUES
+3.PRINT FLOAT VALUE
 import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	    Scanner sc = new Scanner(System.in);
-	      float a = sc.nextFloat();
-	   	System.out.printf("%.2f", a);
-	}
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.println(a);
+    }
 }
 
-4.CHARACTER INPUT
+4.PRINT FLOAT VALUE(TWO VALUE AFTER DECIMAL VALUE)
 import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	    Scanner sc = new Scanner(System.in);
-	      char ch = sc.next().charAt(2);
-	   	System.out.println(ch);
-	}
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.printf("%.2f",a);
+    }
 }
 
-5.CHECK NUMBER WHETHER ZERO OR NOT
+5.PRINT CHARACTER
 import java.util.*;
-public class Main {
-	public static void main(String[] args) {
-	    Scanner sc = new Scanner(System.in);
-	    int a=sc.nextInt();
-	    if(a==0) {
-		System.out.println("Equal");
-	    }
-		else {
-		System.out.println("Not Equal");
-		}
-	}
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char ch=sc.next().charAt(0);
+        System.out.println(ch);
+    }
 }
 
-6.GREATEST OF TWO NUMBER
+6.CHECKING WHETHER THE GIVEN INPUT IS ZERO OR NOT
 import java.util.*;
-public class Main {
-	public static void main(String[] args) {
-	    Scanner sc = new Scanner(System.in);
-	    int a = sc.nextInt();
-	    int b = sc.nextInt();
-	    if(a > b) {
-		System.out.println(a + " is Greater.");
-	    }
-		else {
-		System.out.println(b + " is Greater.");
-		}
-	}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a==0)
+        System.out.print("Equal");
+        else
+        System.out.print("Not Equal");
+    }
 }
 
-7.CHECK WHETHER NUMBER IS POSITIVE OR NEGATIVE OR ZERO
+7.GREATEST OF TWO NUMBERS
 import java.util.*;
-public class Main {
-	public static void main(String[] args) {
-	    Scanner sc = new Scanner(System.in);
-	    int a = sc.nextInt();
-	    
-	    if(a > 0) {
-		System.out.println(a + " is Positive.");
-	    }
-		else if (a < 0){
-		System.out.println(a + " is Negative.");
-		}
-		else {
-		    System.out.println("Zero");
-		}
-	}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int b = sc.nextInt();
+        if(a > b)
+        System.out.print(a+" is greater ");
+        else
+        System.out.print(b+" is greater ");
+    }
 }
 
+8.CHECKING WHETHER A NUMBER IS POSITIVE NEGATIVE OR ZERO
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a > 0)
+        System.out.print("Positive");
+        else if(a<0)
+        System.out.print("Negative");
+        else
+        System.out.print("Zero");
+    }
+}
 
-
+9.CHECK THE GIVEN NUMBER IS DIVISIBLE BY 3 OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a % 3 == 0)
+        System.out.print("DIVISIBLE BY 3");
+        else
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
+    }
+}
