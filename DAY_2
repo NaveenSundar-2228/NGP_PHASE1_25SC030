@@ -64,7 +64,7 @@ public class Main {
 	    int a = sc.nextInt();
 	    int b = sc.nextInt();
 	    if(a > b) {
-		System.out.println(a + " is Greater. ");
+		System.out.println(a + " is Greater.");
 	    }
 		else {
 		System.out.println(b + " is Greater.");
