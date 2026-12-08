@@ -41,4 +41,20 @@ public class Main
 	}
 }
 
+5.CHECK NUMBER WHETHER ZERO OR NOT
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a=sc.nextInt();
+	    if(a==0) {
+		System.out.println("Equal");
+	    }
+		else {
+		System.out.println("Not Equal");
+		}
+	}
+}
+
+
 
