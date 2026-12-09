@@ -177,6 +177,6 @@ public class Main{
 	        n = n/10;
 	    }
 	    
-		System.out.println(y);
+		System.out.println("Sum of digits: "+y);
 	}
 }
