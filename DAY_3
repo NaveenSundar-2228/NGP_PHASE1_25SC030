@@ -198,4 +198,23 @@ public class Main{
 	}
 }
 
-12.
+12.OCCURANCE OF DIGIT
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int m = sc.nextInt();
+	    int y = 0, ans = 0;
+	    while(n != 0) {
+	        y = (n%10);
+	       if(y == m)
+	         ans = ans +1;
+	        n = n/10;
+	    }
+	    
+		System.out.println(ans + " times occured.");
+	}
+}
+
+13.
