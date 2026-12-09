@@ -148,3 +148,19 @@ public class Main {
     }
 }
 
+9.NUMBER OF DIGITS IN INTEGER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int x = 0;
+	    while(n != 0) {
+	        n = n / 10;
+	        x += 1;
+	    }
+	    
+		System.out.println(x +" digits");
+	}
+}
