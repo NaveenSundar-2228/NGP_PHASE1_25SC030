@@ -164,3 +164,19 @@ public class Main
 		System.out.println(x +" digits");
 	}
 }
+
+10.SUM OF DIGIT
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int y = 0;
+	    while(n != 0) {
+	        y = y + (n%10);
+	        n = n/10;
+	    }
+	    
+		System.out.println(y);
+	}
+}
