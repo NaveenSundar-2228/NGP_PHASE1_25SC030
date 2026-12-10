@@ -175,3 +175,28 @@ o/p:
   *****
  *****
 *****
+
+9.PATTERN PRINTING - II
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row < n; row++,System.out.println()) {
+            for (col = 0; col < row; col++)
+            System.out.print(" ");
+            for(col = 0;col < n; col++)
+            System.out.print("*");
+        }
+    }
+}
+o/p:
+5
+*****
+ *****
+  *****
+   *****
+    *****
+
+10.
