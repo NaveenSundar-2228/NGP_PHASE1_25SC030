@@ -153,7 +153,7 @@ public class Main {
     }
 }
 
-8.PATTERN PRINTING
+8.PATTERN PRINTING - I
 import java.util.*;
 public class Main {
     public static void main(String [] args) {
@@ -199,4 +199,83 @@ o/p:
    *****
     *****
 
-10.
+10.PATTERN PRINTING - III
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row < n; row++,System.out.println()) {
+            for (col = 0; col <n - row; col++)
+            System.out.print("*");
+            for(col = 0;col < row; col++)
+            System.out.print(" ");
+            for (col = 0; col <n - row; col++)
+            System.out.print("*");
+        }
+    }
+}
+o/p:
+5
+**********
+**** ****
+***  ***
+**   **
+*    *
+
+11.PATTERN PRINTING - IV
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row < n; row++,System.out.println()) {
+            for (col = 0; col <= row; col++)
+            System.out.print("*");
+            for(col = 0;col <n - row-1; col++)
+            System.out.print(" ");
+            for (col = 0; col <= row; col++)
+            System.out.print("*");
+        }
+    }
+}
+o/p:
+5
+*    *
+**   **
+***  ***
+**** ****
+**********
+
+12.PATTERN PRINTING - V
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row < n; row++,System.out.println()) {
+            for (col = 0; col <= row; col++)
+            System.out.print("*");
+        }
+            for(row = 0;row <n; row++,System.out.println()) {
+                for(col = 0; col < n - row-1; col++)
+                System.out.print("*");
+        }
+    }
+}
+o/p:
+5
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+
+13.
