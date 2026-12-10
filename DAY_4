@@ -127,3 +127,28 @@ public static void main(String[] args) {
    System.out.print("Not Palindrome");
   }  
 }
+
+7.ARMSTRONG NUMBER OR NOT
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = n,c =0;
+        while(m != 0){
+            m = m/10;
+            c++;
+        }
+        m = n;
+        int s = 0;
+        while(m != 0) {
+            int x = m%10;
+            s = s + (int)Math.pow(x,c);
+            m = m / 10;
+        }
+        if(n == s)
+        System.out.println("ARMSTRONG");
+        else
+        System.out.println("NOT ARMSTRONG");
+    }
+}
