@@ -369,3 +369,33 @@ public class Main {
         }
     }
 }
+
+16.PRINTING '0' FIRST AND '1' NEXT
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+    int n = sc.nextInt();
+    int arr[]=new int[n];
+    int a=0,b=0;
+    for(int i = 0;i<n;i++){
+        arr[i]=sc.nextInt();
+        if(arr[i]==0){
+            a++;
+        }
+    }
+    for(int i=0;i<a;i++){
+        arr[i]=0;
+    }
+    for(int i=a;i<n;i++)
+    arr[i]=1;
+     for(int j = 0;j<n;j++){
+        System.out.print(arr[j]+" ");
+    }
+  }
+}
+o/p:
+5
+0 1 0 1 0
+0 0 0 1 1 
