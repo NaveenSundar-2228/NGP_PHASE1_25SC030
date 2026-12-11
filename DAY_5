@@ -370,7 +370,7 @@ public class Main {
     }
 }
 
-16.PRINTING '0' FIRST AND '1' NEXT
+16.PRINTING '0' FIRST AND '1' NEXT IN ARRAY
 import java.util.*;
 public class Main
 {
