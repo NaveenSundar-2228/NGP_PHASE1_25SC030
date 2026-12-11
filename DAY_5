@@ -247,4 +247,39 @@ public class Main {
     }
 }
 
-11.
+11.REVERSING AN ARRAY
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc =  new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i =0;i < n;i++){
+            arr[i] = sc.nextInt();
+        }
+        for(int i = n-1;i >= 0;i--){
+            System.out.print(arr[i]+" ");
+        }
+    }
+}
+
+12.FINDING NUMBER DIVISIBLE BY 2 & 3
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc =  new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int sum = 0,c = 0;
+        for(int i = 0;i < n;i++) {
+            arr[i] = sc.nextInt();
+            if(arr[i]%2 == 0 && arr[i]%3 ==0) {
+            sum += arr[i];
+            c++;
+            }
+        }    
+        System.out.println(sum/c);
+    }
+}
+
+13.
