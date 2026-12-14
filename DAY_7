@@ -1,4 +1,4 @@
-1.COUNT OF CHARACTER
+1..COUNT OF CHARACTER
 import java.util.*;
 public class Main {
     public static void main(String [] args) {
@@ -12,3 +12,22 @@ public class Main {
         
     }
 }
+
+2.COUNT THE OCCURANCE OF WORD IN STRING
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int w =0;
+        for(char ch:s.toCharArray()) {
+            if(ch == ' ')
+            w++;
+        }
+        w += 1;
+        System.out.print(w);
+        
+    }
+}
+
+3.
