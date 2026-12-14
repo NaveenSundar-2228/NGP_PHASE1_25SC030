@@ -202,4 +202,43 @@ public class Main {
     }
 }
 
-12.
+12.APPEND TWO STRING
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String s2 = sc.nextLine();
+        StringBuilder obj1 = new StringBuilder(s1);
+        obj1.append(s2);
+        System.out.println(obj1);
+    }
+}
+
+13.DELETE STRING USING RANGE
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int st = sc.nextInt();
+        int e = sc.nextInt();
+        StringBuilder obj1 = new StringBuilder(s);
+        obj1.delete(st,e);
+        System.out.println(obj1);
+    }
+}
+
+14.DELETE SPECIFIC CHARACTER
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int x = sc.nextInt();
+        
+        StringBuilder obj1 = new StringBuilder(s);
+        obj1.deleteCharAt(x);
+        System.out.println(obj1);
+    }
+}
