@@ -49,6 +49,8 @@ public class Main {
     }
 }
 
+(0R) 
+
 USING BUILT FUNCTION COUNT THE OCCURANCE OF VOWELS
 import java.util.*;
 public class Main {
@@ -115,4 +117,89 @@ public class Main {
     }
 }
 
-7.
+7.REVERSING A STRING
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev="";
+        for(char ch:s.toCharArray()) {
+            rev = ch + rev;
+        }
+           System.out.print(rev);
+    }
+}
+
+8.PRINT THE UNIQUE ELEMENTS WITHOUT DUPLICATES
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch:s.toCharArray()) {
+            arr[ch]++;
+        }
+        for(int i = 0;i<256;i++) {
+            if(arr[i] == 1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+9.PRINT THE UNIQUE ELEMENTS WITH DUPLICATES
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch:s.toCharArray()) {
+            arr[ch]++;
+        }
+        for(int i = 0;i<256;i++) {
+            if(arr[i] >= 1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+10.COUNTING THE OCCURANCE OF CHARACTER IN STRING
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch:s.toCharArray()) {
+            arr[ch]++;
+        }
+        for(int i = 0;i<256;i++) {
+            if(arr[i] > 0)
+            System.out.println((char)(i) + " : "+ arr[i]);
+        }
+    }
+}
+
+11.CHECK WHETHER STRING IS PALINDROME OR NOT
+import java.util.*;
+public class Main {
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String n = "";
+        for(char ch:s.toCharArray()) {
+            n = ch + n;
+        }
+        if(s.equals(n)) {
+            System.out.println("String palindrome.");
+        }
+        else {
+            System.out.println("Not a String palindrome.");
+        }
+        
+    }
+}
+
+12.
