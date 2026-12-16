@@ -1,1 +1,17 @@
+1.DEFAULT CONSTRUCTOR
+public class Main
+{
+    int rollno;
+    String name;
+    public Main(){
+        System.out.println("constructor executed"+"   "+name+rollno);
+    }
+public static void main(String[] args) {
+   Main obj  = new  Main();
+   
+System.out.println("Hello World");
+}
+}
+
+2.
 
