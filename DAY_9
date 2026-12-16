@@ -33,3 +33,33 @@ System.out.println("Hello World");
 }
 }
 
+3.COPY CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    public Main(int n,String m){
+        this.rollno=n;
+        this.name=m;
+        System.out.println("constructor executed"+"   "+name+"   "+rollno);
+    }
+    public Main(Main  obj1){
+        this.rollno=55;
+        this.name="hii";
+    }
+    void display(){
+        System.out.println(rollno+"  "+name);
+    }
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int n=sc.nextInt();
+   String m=sc.next();
+   Main obj  = new  Main(n,m);
+   Main obj1 = new  Main(obj);
+System.out.println("Hello World");
+obj1.display();
+}
+}
+
+4.
