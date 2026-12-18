@@ -1,1 +1,65 @@
+1.METHOD OVERLOADING (DIFFERENT NUMBER OF PARAMETER)
+import java.util.*;
+class Main {
+    void add(int a,int b) {
+        System.out.println(a+b);
+    }
+    void add (int a,int b,int c) {
+        System.out.println(a+b+c);
+    }
+    
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        Main obj = new Main();
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        obj.add(a,b);
+        obj.add(a,b,c);
+    }
+}
 
+2.DIFFERENT TYPES OF PARAMETER
+import java.util.*;
+class Main {
+    void display(int a,float b) {
+        System.out.println(a+" "+b);
+    }
+    void display(double c,char d) {
+        System.out.println(c+" "+d);
+    }
+    
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        Main obj = new Main();
+        int a = sc.nextInt();
+        float b = sc.nextFloat();
+        double c = sc.nextDouble();
+        char d = sc.next().charAt(0);
+        obj.display(a,b);
+        obj.display(c,d);
+    }
+}
+
+3.DIFFERENT ORDER OF PARAMETER
+import java.util.*;
+class Main {
+    void display(int a,char b) {
+        System.out.println(a+" "+b);
+    }
+    void display(char a,int b) {
+        System.out.println(a+" "+b);
+    }
+    
+    public static void main(String [] args) {
+        Scanner sc = new Scanner(System.in);
+        Main obj = new Main();
+        int a = sc.nextInt();
+        char b = sc.next().charAt(0);
+        
+        obj.display(a,b);
+        obj.display(a,b);
+    }
+}
+
+4.
