@@ -108,7 +108,7 @@ class Main{
     
     public static void main(String [] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter the Register Number: ");
+        System.out.println("Enter the Register Number: ");
         int regno = sc.nextInt();
         sc.nextLine();
         System.out.println("Enter the Name: ");
@@ -153,4 +153,27 @@ class Main{
     }
 }
 
-5.
+5.METHOD OVERRIDING
+class Payment {
+    void pay() {
+        System.out.println("Payment should be processed by bank.");
+    }
+}
+class Gpay extends Payment {
+    void pay() {
+        System.out.println("pin is required");
+    }
+}
+class Creditcard extends Payment {
+    void pay() {
+        System.out.println("number & expire date is required");
+    }
+}
+class Main{
+    public static void main(String [] args) {
+        Payment g = new Payment();
+        g.pay();
+        Payment c = new Creditcard();
+        c.pay();
+    }
+}
