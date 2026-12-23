@@ -1,438 +1,391 @@
-1.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
+ARRAYLIST:
+1.import java.util.*;
+public class Main {
+    public static void main(String[] args) {
         ArrayList obj=new ArrayList();
-        obj.add(10);
-        obj.add(20);
-        obj.add(3.5);
-        obj.add('a');
-        obj.add("hello");
-       
-        System.out.println(obj);
+        obj.add(1);
+        obj.add(15);
+        obj.add(3.14);
+        obj.add('h');
+        obj.add("Hello");
+        System.out.print(obj);
     }
 }
-OUTPUT:
-[10, 20, 3.5, a, hello]
------------------------------------------------------------------------------------------------------------------------------
 
-2.
+2.TO GET INPUT FROM USER AND PRINT:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.next());
+        System.out.print(obj);
+    }
+}
+
+3.TO GET SPECIFIC D.T USING GENERIC TYPE:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+        System.out.print(obj);
+    }
+}
+
+4.ADDING AT SPECIFIC INDEX:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+       obj.add(2,33);  //adding at specific index
+        System.out.print(obj);
+    }
+}
+
+5.USING GET():
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+       obj.add(2,33);  
+        System.out.print(obj.get(1));
+    }
+}
+
+6.SET AND REMOVE():
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+       obj.set(2,33);  //SET at specific index
+        System.out.println(obj);
+        obj.remove(2);
+        System.out.print(obj);
+    }
+}
+O/P:
+1 2 3 4
+[1, 2, 33, 4]
+[1, 2, 4]
+
+7.REMOVING ELEMENT AND LENGTH:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(20));
+        System.out.print(obj);
+        System.out.println(obj.size());
+    }
+}
+
+8.CONTAINS,ISEMPTY AND CLEAR
 import java.util.*;
 class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
+    public static void main(String[] args){
+        ArrayList obj = new ArrayList();
         Scanner sc=new Scanner(System.in);
         int i,n;
         n=sc.nextInt();
         for(i=0;i<n;i++)
         obj.add(sc.nextInt());
-        System.out.println(obj);
+        System.out.println(obj.contains(3));
+        obj.clear();
+        System.out.println(obj.isEmpty());
+        System.out.println(obj.size());
     }
 }
 
-OUTPUT:
-5
-2 4 2 1 1
-[2, 4, 2, 1, 1]
-----------------------------------------------------------------------------------------------------------------------------------
-
-3.
+9.INDEXOF AND LASTINDEXOF:
 import java.util.*;
 class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        obj.add(10);
-        obj.add(20);
-        obj.add(2.5);
-        System.out.println(obj);
-    }
-}
-
-OUTPUT:
-[10, 20, 2.5]
-------------------------------------------------------------------------------------------------------------------------------------
-
-4.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
-        ArrayList<Integer> obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        obj.add(10);
-        obj.add(20);
-        obj.add(2.5);
-        System.out.println(obj);
-    }
-}
-
-OUTPUT:
-Main.java:8: error: incompatible types: double cannot be converted to Integer
-        obj.add(2.5);
-                ^
-Note: Main.java uses unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1 error
-
-----------------------------------------------------------------------------------------------------------------------------------------
-
-5.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
+    public static void main(String[] args){
+        ArrayList obj = new ArrayList();
         Scanner sc=new Scanner(System.in);
         int i,n;
         n=sc.nextInt();
         for(i=0;i<n;i++)
         obj.add(sc.nextInt());
-       
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.println(obj.get(3));
+        System.out.println(obj.contains(3));
+        System.out.println(obj.indexOf(10));
+        System.out.println(obj.lastIndexOf(10));
     }
 }
-
-OUTPUT:
-5
-101 20 30 40 50
-[10, 20, 30, 40, 50]
-[10, 50, 20, 30, 40, 50]
-30
-
------------------------------------------------------------------------------------------------------------------------------------------------
-6.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-       
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.println(obj.get(3));
-        obj.set(1,100);
-        System.out.println(obj);
-        obj.remove(5);
-        System.out.println(obj);
-    }
-}
-
-OUTPUT:
-5
-10 20 30 40 50
-[10, 20, 30, 40, 50]
-[10, 50, 20, 30, 40, 50]
-30
-[10, 100, 20, 30, 40, 50]
-[10, 100, 20, 30, 40]
---------------------------------------------------------------------------------------------------------------------------------------------------
-7.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-       
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.println(obj.get(3));
-        obj.set(1,100);
-        System.out.println(obj);
-        obj.remove(5);
-        System.out.println(obj);
-        obj.remove(Integer.valueOf(100));
-          System.out.println(obj);
-          System.out.println(obj.size());
-    }
-}
-
-OUTPUT:
-5
-10 20 304 40 5- 0
-[10, 20, 30, 40, 50]
-[10, 50, 20, 30, 40, 50]
-30
-[10, 100, 20, 30, 40, 50]
-[10, 100, 20, 30, 40]
-[10, 20, 30, 40]
-4
-----------------------------------------------------------------------------------------------------------------------------------------------------
-
-8.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-       
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.println(obj.get(3));
-        obj.set(1,100);
-        System.out.println(obj);
-        obj.remove(5);
-        System.out.println(obj);
-        obj.remove(Integer.valueOf(100));
-          System.out.println(obj);
-          System.out.println(obj.size());
-          System.out.println(obj.contains(10));
-         
-          obj.clear();
-          System.out.println(obj);
-          System.out.println(obj.isEmpty());
-    }
-}
-
-OUTPUT:
-5
-01 10 20 30 40 50
-[10, 20, 30, 40, 50]
-[10, 50, 20, 30, 40, 50]
-30
-[10, 100, 20, 30, 40, 50]
-[10, 100, 20, 30, 40]
-[10, 20, 30, 40]
-4
-true
-[]
-true
----------------------------------------------------------------------------------------------------------------------------------------------------
-9.
-import java.util.*;
-class Main{
-    public static void main(String[]args) {
-        ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-       
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.println(obj.get(3));
-        obj.set(1,100);
-        System.out.println(obj);
-        obj.remove(5);
-        System.out.println(obj);
-        obj.remove(Integer.valueOf(100));
-          System.out.println(obj);
-          System.out.println(obj.size());
-          System.out.println(obj.contains(10));
-         
-          //obj.clear();
-          System.out.println(obj);
-          System.out.println(obj.isEmpty());
-          System.out.println(obj.indexOf(10));
-          System.out.println(obj.lastIndexOf(10));
-    }
-}
-
-OUTPUT:
-5
-10 23 0 30 40 50'
-[10, 20, 30, 40, 50]
-[10, 50, 20, 30, 40, 50]
-30
-[10, 100, 20, 30, 40, 50]
-[10, 100, 20, 30, 40]
-[10, 20, 30, 40]
-4
-true
-[10, 20, 30, 40]
+O/P:
+10 20 30 10
 false
 0
-0
+3
 
-----------------------------------------------------------------------------------------------------------------------------------------------------
-10.
+----------------------------------------------------------------------------------------------------------------------------------
+
+LINKEDLIST:
+
 1. add()
 Used to add elements to the LinkedList.
 obj.add(10);
 obj.add(20);
 Output
- 
 [10, 20]
+ 
 2. addFirst()
 Adds element at the beginning.
 obj.addFirst(5);
 Output
 [5, 10, 20]
+
 3. addLast()
 Adds element at the end.
 obj.addLast(30);
 Output
 [5, 10, 20, 30]
+
 4. get()
 Access a specific index element.
 obj.get(1);
 Output
 10
+
 5. getFirst()
 Returns the first element.
 obj.getFirst();
 Output
 5
+
 6. getLast()
 Returns the last element.
 obj.getLast();
 Output
 30
+
 7. set()
 Used to update/replace an element.
 obj.set(1, 100);
 Output
 [5, 100, 20, 30]
+
 8. remove()
 Removes element using index.
 obj.remove(2);
 Output
 [5, 100, 30]
+
 9. removeFirst()
 Removes the first element.
 obj.removeFirst();
 Output
 [100, 30]
+
 10. removeLast()
 Removes the last element.
 obj.removeLast();
 Output
 [100]
+
 11. contains()
 Checks whether element exists or not.
 obj.contains(100);
 Output
 true
+
 12. size()
 Returns total number of elements.
 obj.size();
 Output
 1
+
 13. clear()
 Removes all elements from the LinkedList.
 obj.clear();
+
 14. isEmpty()
 Checks whether list is empty.
 obj.isEmpty();
 
+PROGRAMS:
+1.ADD,ADDFIRST AND ADDLAST:
 import java.util.*;
-class Main {
-public static void main(String[]args) {
-LinkedList obj=new LinkedList();
-
-Scanner sc=new Scanner(System.in);
-
-int n=sc.nextInt();
-for(int i=0; i<n; i++) {
-obj.add(sc.nextInt());
-}
-System.out.println("THE LINKED LIST CREATED IS"+obj);
-obj.addFirst(5);
-System.out.println("AFTER ADDING 5 TO THE FIRST INDEX"+obj);
-obj.addLast(30);
-System.out.println("AFTER ADDING 30 TO THE LAST INDEX"+obj);
-
-System.out.println(obj.get(1));
-System.out.println(obj.getFirst());
-System.out.println(obj.getLast());
-
-obj.set(1, 100);
-System.out.println(obj);
-
-obj.remove(2);
-System.out.println(obj);
-
-obj.removeFirst();
-System.out.println(obj);
-
-obj.removeLast();
-System.out.println(obj);
-
-obj.contains(100);
-System.out.println(obj);
-
-System.out.println(obj.size());
-
-obj.clear();
-System.out.println(obj);
-
-obj.isEmpty();
-System.out.println(obj);
-
-}
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        obj.addFirst(33);
+        obj.addLast(100);
+        System.out.print(obj);
+    }
 }
 
-OUTPUT:
-5
-10 20 30 4, 0 50
-THE LINKED LIST CREATED IS[10, 20, 30, 40, 50]
-AFTER ADDING 5 TO THE FIRST INDEX[5, 10, 20, 30, 40, 50]
-AFTER ADDING 30 TO THE LAST INDEX[5, 10, 20, 30, 40, 50, 30]
-10
-5
-30
-[5, 100, 20, 30, 40, 50, 30]
-[5, 100, 30, 40, 50, 30]
-[100, 30, 40, 50, 30]
-[100, 30, 40, 50]
-[100, 30, 40, 50]
+2.GET,GETFIRST AND GETLAST:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        obj.addFirst(33);
+        obj.addLast(100);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        System.out.println(obj.getFirst());
+        System.out.print(obj.getLast());
+    }
+}
+
+3.SET:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.set(2,25);
+        System.out.println(obj);
+    }
+}
+O/P:
+10 20 30 40
+[10, 20, 30, 40]
+[10, 20, 25, 40]
+
+4.REMOVE,REMOVEFIRST AND REMOVELAST:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(2);
+        obj.removeFirst();
+        obj.removeLast();
+        System.out.println(obj);
+    }
+}
+O/P:
+10 20 30 40 50 60
+[10, 20, 30, 40, 50, 60]
+[20, 40, 50]
+
+5.CONTAINS,SIZE,CLEAR AND ISEMPTY:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        System.out.println(obj.contains(20));
+        System.out.println(obj.size());
+        obj.clear();
+        System.out.println(obj.isEmpty());
+    }
+}
+O/P:
+10 20 30 40
+[10, 20, 30, 40]
+true
 4
-[]
-[]
+true
+
+------------------------------------------------------------------------------------------------------------------------------------------
+1)A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
 
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Expected Output
+Student Marks:
 
-11.
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+
+ans:
 import java.util.*;
-class Students {
-public static void main(String[]args) {
-
-Scanner sc=new Scanner(System.in);
-ArrayList <Integer>m=new ArrayList();
-int Total=0;
-int n=sc.nextInt();
-
-System.out.println("Enter"+n+"Student Marks");
-
-for(int i=0;i<n;i++){
-   m.add(sc.nextInt());
+class Student{
+    void display(){
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+        for(int i=0;i<5;i++)
+        obj.add(sc.nextInt());
+        int t=0;
+        System.out.println("Student Marks: ");
+        for(int i=0;i<5;i++){
+            t=t+obj.get(i);
+            System.out.println(obj.get(i));
+        }
+        System.out.println("Total Marks: "+t);
+        System.out.println("Average Marks: "+(t/5));
+    }
 }
-for(int marks:m){
-   System.out.println(marks+"");
-   System.out.println();
-   
-   Total+=marks;
+class Main{
+    public static void main(String[] args){
+        Student obj=new Student();
+        obj.display();
+    }
 }
-System.out.println();
-double avg=(double)Total/n;
-System.out.println(avg);
 
-}
-}
-------------------------------------------------------------------------------------------------------------------------------------------------
+O/P:
+89 90 89 90 89
+Student Marks:
+89
+90
+89
+90
+89
+Total Marks: 447
+Average Marks: 89
 
-12.
-Scenario: Supermarket Billing System
+-------------------------------------------------------------------------------------------------------------------------------------------
+2) Scenario: Supermarket Billing System
 A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
 Problem Statement
 Create a Java program using a class called Shopping.
@@ -469,100 +422,283 @@ Discount Amount: Rs. 1000
 
 Final Bill Amount: Rs. 4000
 
-
-{
-public static void main(String[]args) {
-   
-ArrayList <Integer>obj=new ArrayList();
-Scanner sc=new Scanner(System.in);
-int sum=0;
-double discount=0;
-int n=sc.nextInt();
-
-System.out.println("Enter"+n+"Product Prices: ");
-
-for(int i=0;i<n;i++){
-   obj.add(sc.nextInt());
-}
-System.out.println("Product Prices: ");
-for(int prices:obj){
-   System.out.println(prices);
-   sum=sum+prices;
-}
-System.out.println("Total Amount: Rs "+sum);
-if(sum<1000){
-discount=0;
-System.out.println("Discount: No discount");
-}
-if(sum>=1000 &&sum<=2999){
-discount=0.10;
-System.out.println("Discount: 10%");
-}
-if(sum<3000 &&sum<=4999){
-discount=0.15;
-System.out.println("Discount: 15%");
-}
-if(sum<5000){
-discount=0.20;
-System.out.println("Discount: 20%");
-}
-System.out.println("Discount amount: Rs."+(int) (sum*discount));
-System.out.println("Discount amount: Rs."+(int)(sum-sum*discount));
-
-}
-}
-
-OUTPUT:
-5
-Enter5Product Prices:
-500 1200 800 1500 1000
-Product Prices:
-500
-1200
-800
-1500
-1000
-Total Amount: Rs 5000
-Discount amount: Rs.0
-Discount amount: Rs.5000
--------------------------------------------------------------------------
-VECTOR
-
-mport java.util.Vector;
-
-public class Main {
-    public static void main(String[] args) {
-
-        Vector<Integer> v = new Vector<>();
-
-        v.add(10);
-        v.add(20);
-        v.add(30);
-        v.add(40);
-
-        System.out.println("Vector: " + v);
-
-        System.out.println("Get: " + v.get(1));
-
-        v.set(1, 25);
-        System.out.println("After update: " + v);
-
-        v.remove(2);
-        System.out.println("After remove: " + v);
-
-        System.out.println("Size: " + v.size());
-
-        System.out.println("Contains 10: " + v.contains(10));
-
-        System.out.println("First Element: " + v.firstElement());
-
-        System.out.println("Last Element: " + v.lastElement());
-
-        System.out.println("Capacity: " + v.capacity());
-
-        System.out.println("Empty: " + v.isEmpty());
-
-        v.clear();
-        System.out.println("After clear: " + v);
+ans:
+import java.util.*;
+class Shopping{
+    void display(){
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+        for(int i=0;i<5;i++)
+        obj.add(sc.nextInt());
+        int t=0;
+        System.out.println("Product Prices: ");
+        for(int i=0;i<5;i++){
+            t=t+obj.get(i);
+            System.out.println(obj.get(i));
+        }
+        System.out.println("Total Amount: "+t);
+        int dis=0;
+        if(t<1000) System.out.println("No Discount");
+        else if(t<=2999&&t>=1000) dis=10;
+        else if(t<=4999&&t>=3000) dis=15;
+        else dis=20;
+        System.out.println("Discount: "+dis+"%");
+        int da=(t*dis/100);
+        System.out.println("Discount Amount: Rs."+da);
+        System.out.println("Final Amount: Rs."+(t-da));
     }
 }
+class Main{
+    public static void main(String[] args){
+        Shopping obj=new Shopping();
+        obj.display();
+    }
+}
+O/P:
+Product Prices:
+10
+10
+10
+10
+10
+Total Amount: 50
+No Discount
+Discount: 0%
+Discount Amount: Rs.0
+Final Amount: Rs.50
+
+--------------------------------------------------------------------------------------------------------------------------------------
+STACK:
+
+1. push()
+Adds an element to the top of the stack.
+Stack<Integer> st = new Stack<>();
+st.push(10);
+st.push(20);
+st.push(30);
+Output
+[10, 20, 30]
+
+2. pop()
+Removes and returns the top element.
+st.pop();
+Output
+30
+Stack becomes
+[10, 20]
+
+3. peek()
+Returns the top element without removing it.
+st.peek();
+Output
+20
+
+4. empty()
+Checks whether the stack is empty.
+st.empty();
+Output
+false
+
+5. search()
+Returns the position of an element from the top (1-based).
+st.search(10);
+Output
+2
+
+6. add()
+Adds an element to the end (inherited from Vector).
+st.add(40);
+Output
+[10, 20, 40]
+
+7. get()
+Returns the element at the specified index.
+st.get(1);
+Output
+20
+
+8. set()
+Updates an element.
+st.set(1, 100);
+Output
+[10, 100, 40]
+
+9. contains()
+Checks whether an element exists.
+st.contains(100);
+Output
+true
+
+10. remove(int index)
+Removes an element using its index.
+st.remove(1);
+Output
+[10, 40]
+
+11. remove(Object o)
+Removes the specified element.
+st.remove(Integer.valueOf(40));
+Output
+[10]
+
+12. clear()
+Removes all elements.
+st.clear();
+Output
+[]
+
+13. size()
+Returns the number of elements.
+st.size();
+Output
+3
+
+14. isEmpty()
+Checks whether the stack is empty.
+st.isEmpty();
+Output
+true
+
+15. firstElement()
+Returns the bottom (first) element
+
+Program:
+1.PUSH,POP,PEEK AND EMPTY:
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Stack<Integer> st = new Stack<>();
+st.push(10);
+st.push(20);
+st.push(30);
+System.out.println(st);
+st.pop();
+System.out.println(st);
+System.out.println(st.peek());
+System.out.println(st.empty());
+}
+}
+
+2.SEARCH ,ADD , SET AND GET:
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Stack<Integer> st = new Stack<>();
+st.push(10);
+st.push(20);
+st.push(30);
+System.out.println(st);
+System.out.println(st.search(10));
+st.add(55);
+st.set(1,66);
+System.out.println(st.get(2));
+System.out.println(st);
+}
+}
+
+3.CONTAINS AND REMOVE:
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Stack<Integer> st = new Stack<>();
+st.push(10);
+st.push(20);
+st.push(30);
+System.out.println(st);
+System.out.println(st.contains(10));
+st.remove(1);
+st.remove(Integer.valueOf(20));
+System.out.println(st);
+}
+}
+
+4.CLEAR,SIZE,ISEMPTY AND FIRSTELEMENT:
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Stack<Integer> st = new Stack<>();
+st.push(10);
+st.push(20);
+st.push(30);
+System.out.println(st);
+System.out.println(st.size());
+System.out.println(st.isEmpty());
+System.out.println(st.firstElement());
+st.clear();
+}
+}
+
+------------------------------------------------------------------------------------------------------------------------------------------
+Vector
+
+add(element)       - Adds an element to the Vector.
+add(index, element) - Adds an element at a specified index.
+get(index) - Returns the element at the specified index.
+set(index, element) - Replaces an element at the specified index.
+remove(index) - Removes the element at the specified index.
+remove(element) - Removes the specified element.
+size() - Returns the number of elements in the Vector.
+capacity() - Returns the current storage capacity of the Vector.
+contains(element) - Checks whether the element exists in the Vector.
+isEmpty() - Checks whether the Vector is empty.
+clear() - Removes all elements from the Vector.
+firstElement() - Returns the first element of the Vector.
+lastElement() - Returns the last element of the Vector.
+indexOf(element) - Returns the first occurrence index of an element.
+lastIndexOf(element) - Returns the last occurrence index of an element.
+elementAt(index) - Returns the element at the specified index.
+addElement(element) - Adds an element to the end of the Vector.
+removeElement(element)- Removes the first occurrence of the specified element.
+removeAllElements() - Removes all elements from the Vector.
+insertElementAt(element, index) - Inserts an element at the specified index.
+setSize(size) - Changes the number of elements in the Vector.
+toArray() - Converts the Vector into an array.
+
+import java.util.Arrays;
+import java.util.Vector;
+
+public class VectorMethodsDemo {
+    public static void main(String[] args) {
+        // Initialize a Vector of Strings
+        Vector<String> fruits = new Vector<>();
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.addElement("Mango");
+        fruits.add("Banana"); // Duplicate added to test index methods
+        System.out.println("Initial Vector: " + fruits);
+        fruits.add(1, "Orange");
+        fruits.insertElementAt("Grapes", 3);
+        System.out.println("After insertions: " + fruits);
+        System.out.println("Element at index 2 (get): " + fruits.get(2));
+        System.out.println("Element at index 3 (elementAt): " + fruits.elementAt(3));
+        System.out.println("First element: " + fruits.firstElement());
+        System.out.println("Last element: " + fruits.lastElement());
+        fruits.set(0, "Pineapple");
+        System.out.println("After replacing index 0: " + fruits);
+        System.out.println("Contains 'Mango'? " + fruits.contains("Mango"));
+        System.out.println("First index of 'Banana': " + fruits.indexOf("Banana"));
+        System.out.println("Last index of 'Banana': " + fruits.lastIndexOf("Banana"));
+        System.out.println("Current Size: " + fruits.size());
+        System.out.println("Current Capacity: " + fruits.capacity());
+        fruits.remove(2); // Removes element at index 2
+        fruits.remove("Grapes"); // Removes "Grapes"
+        fruits.removeElement("Banana"); // Removes first occurrence of "Banana"
+        System.out.println("After removals: " + fruits);
+        fruits.setSize(5); // Expands size to 5, padding extra slots with null
+        System.out.println("After setSize(5): " + fruits);
+        Object[] fruitArray = fruits.toArray();
+        System.out.println("Converted to Array: " + Arrays.toString(fruitArray));
+        fruits.clear();
+        System.out.println("After clear(), isEmpty(): " + fruits.isEmpty());
+        fruits.add("Kiwi");
+        fruits.removeAllElements();
+        System.out.println("After removeAllElements(), size: " + fruits.size());
+    }
+}
+
+
+
