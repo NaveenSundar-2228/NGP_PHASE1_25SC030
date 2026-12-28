@@ -97,3 +97,107 @@ class Main{
         m.display();
     }
 }
+
+3.CHECK ODD OR EVEN ELEMENT
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        Node temp=head;
+        int c=0;
+        int g=0;
+        if(temp==null){
+            System.out.print("LinkedList is empty.");
+        }
+        while(temp!=null){
+            if(temp.data%2!=0){
+                c++;
+            }
+            else{
+                g++;
+            }
+            temp=temp.next;
+        }
+        System.out.print("ODD COUNT: "+c+"\nEVEN COUNT: "+g);
+       
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+
+4.FINDING MAXIMUM ELEMENT
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        Node temp=head;
+        int max=temp.data;
+        if(temp==null){
+            System.out.print("LinkedList is empty.");
+        }
+        while(temp!=null){
+            if(temp.data>max){
+                max=temp.data;
+            }
+            
+            temp=temp.next;
+        }
+        System.out.println("MAX ELEMENT IS: "+max);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
