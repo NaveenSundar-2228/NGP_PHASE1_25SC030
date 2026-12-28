@@ -201,3 +201,53 @@ class Main{
         m.display();
     }
 }
+
+5.FINDING MINIMUM ELEMENT
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        Node temp=head;
+        int min=temp.data;
+        if(temp==null){
+            System.out.print("LinkedList is empty.");
+        }
+        while(temp!=null){
+            if(temp.data<min){
+                min=temp.data;
+            }
+            
+            temp=temp.next;
+        }
+        System.out.println("MIN ELEMENT IS: "+min);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
