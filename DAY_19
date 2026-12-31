@@ -1,6 +1,4 @@
 1.REVERSING A STRING USING STACK:
-
-
 import java.util.*;
 class Stack{
     int top;
